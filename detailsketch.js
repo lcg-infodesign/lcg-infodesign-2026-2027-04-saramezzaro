@@ -51,7 +51,7 @@ function draw(){
   fill(30, 40, 50);
   textSize(30);
   textAlign(LEFT, TOP);
-  text("WORLD'S RIVERS VISUALIZATION - esercitazione 3", margin, margin);
+  text("WORLD'S RIVERS VISUALIZATION - esercitazione 4", margin, margin);
 
   fill(R, G, 240);
   textSize(30);
